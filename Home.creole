@@ -1,3 +1,14 @@
+# Transcription Index
+
+transcription | note
+-----------------------------------|-------------------
+[test1](test1/readme.md)  | test1
+[test2](test2/readme.md)  | test2
+
+
+
+
+
 Welcome to the manuscript transcription wiki!
 
 This is a guide of how to create, update and use the transcription Git.
