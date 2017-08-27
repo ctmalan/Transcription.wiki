@@ -1,6 +1,6 @@
 # Transcription wiki
 
-Follow [README](../../Transcription/README.md) for the transcription index.
+Follow [README](../blob/master//README.md) for the transcription index.
 
 Welcome to the manuscript transcription wiki!
 
