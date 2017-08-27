@@ -1,9 +1,16 @@
-Welcome to the Transcription wiki!
+Welcome to the manuscript transcription wiki!
 
 This is a guide of how to create, update and use the transcription Git.
 
 Instead of using an external application and storing the results in the Git, we only use the Git here.
 
 Maybe we will do other stuff later...
+
+The concept is as follows:
+
+* create the folder structure
+* upload the source document
+* create the readme describing the source document and the transcriptions
+* create the links to this specific readme
 
 c-:
