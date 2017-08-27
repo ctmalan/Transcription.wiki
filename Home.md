@@ -1,13 +1,6 @@
-# Transcription Index
+# Transcription wiki
 
-transcription | note
------------------------------------|-------------------
-[test1](test1/readme.md)  | test1
-[test2](test2/readme.md)  | test2
-
-
-
-
+Follow [README](../README.md) for the transcription index.
 
 Welcome to the manuscript transcription wiki!
 
